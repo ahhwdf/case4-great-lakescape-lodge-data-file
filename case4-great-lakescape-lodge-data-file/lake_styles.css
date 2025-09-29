@@ -1,0 +1,239 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: 'MyFont';
+    src: url('cac_champagne.woff') format('woff'),
+         url('cac_champagne.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+h1 {
+    font-family: 'MyFont', Arial, sans-serif;
+    font-size: 5.5em !important; 
+    margin-top: 0; 
+    margin-bottom: 0; 
+}
+
+h2{
+    font-family: 'MyFont', Arial, sans-serif;
+    font-size: 2.5em !important; 
+    margin-top: 0; 
+    margin-bottom: 0; 
+}
+
+body {
+    line-height: 1.6;
+    margin: 0 auto;
+    padding: 0;
+    background-color: olive;
+    color: black;
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    grid-template-areas: 
+        "header header"
+        "leftcol rightcol"
+        "footer footer";
+    gap: 0;
+    column-gap: 0;
+    max-width: 1440px;
+}
+
+
+
+header {
+    background: url("lake_header.jpg") no-repeat center;
+    background-size: cover;
+    color: snow;
+    padding: 0;
+    margin: 0;
+    grid-area: header;
+}
+
+header > nav > ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 30px;
+    background-color: mediumpurple;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    padding: 20px 30px;
+}
+
+header nav a:hover {
+    background-color: rebeccapurple;
+}
+
+header nav a:active {
+    background-color: mediumpurple;
+}
+
+header > nav > ul > li > a {
+    font-weight: bold;
+}
+
+
+
+#leftcol {
+    background-color:darkslategray ;
+    color: white;
+    padding: 20px;
+    margin: 0;
+    grid-area: leftcol;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    grid-template-areas: 
+        "title title"
+        "photo photo"
+        "para1 para1"
+        "para2 para2"
+        "para3 para3"
+        "para4 para4"
+        "aside1 aside2";
+}
+
+#leftcol p {
+    color: snow;
+    font-weight: bold;
+}
+
+#leftcol aside:nth-of-type(1) {
+    background-color: darkgreen; 
+    padding: 10px; 
+}
+
+#leftcol aside:nth-of-type(2) {
+    background-color: darkcyan; 
+    padding: 10px; 
+}
+
+#leftcol aside a {
+  color: cyan; 
+  text-decoration: underline; 
+}
+
+aside cite a:hover {
+  color: yellow; 
+  text-decoration: underline; 
+}
+
+#leftcol aside h1 {
+    font-family:  inherit;
+    font-size: 2.5em !important;
+}
+
+#leftcol aside h2 {
+    font-family:  inherit;
+    font-size: 1.5em !important;
+}
+
+#leftcol img {
+    max-width: 100%;
+    height: auto;
+    margin: 10px 0;
+    grid-area: photo;
+}
+#leftcol p:nth-of-type(1) { grid-area: para1; }
+#leftcol p:nth-of-type(2) { grid-area: para2; }
+#leftcol p:nth-of-type(3) { grid-area: para3; }
+#leftcol p:nth-of-type(4) { grid-area: para4; }
+#leftcol aside:nth-of-type(1) { grid-area: aside1; }
+#leftcol aside:nth-of-type(2) { grid-area: aside2; }
+
+#leftcol a:hover {
+    color: yellow;
+    text-decoration: underline;
+}
+
+aside ul {
+    list-style-type: square;
+    padding-left: 20px;
+    margin: 10px 0;
+}
+aside li {
+    margin-bottom: 8px;
+    color: white;
+}
+
+
+
+#rightcol {
+    background-color: rebeccapurple;
+    color: snow;
+    padding: 20px;
+    margin: 0;
+    grid-area: rightcol;
+}
+
+#rightcol h2 {
+    color: white;
+    padding-bottom: 5px;
+    margin-top: 5px;
+}
+
+#rightcol ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-left: 15px;
+}
+
+#rightcol li {
+    margin: 8px 0;
+}
+
+#rightcol a {
+    color: snow;
+    text-decoration: none;
+}
+
+#rightcol a:hover {
+    color: yellow;
+    text-decoration: underline;
+}
+
+#rightcol ul li a {
+    text-transform: lowercase;
+}
+
+
+
+blockquote::before {
+    content: "“";
+    font-size: 2em;
+    color: lightpink;
+    line-height: 0.1em;
+    margin-right: 5px;
+    vertical-align: -0.4em;
+}
+
+blockquote::after {
+    content: "”";
+    font-size: 2em;
+    color: lightpink;
+    line-height: 0.1em;
+    margin-left: 5px;
+    vertical-align: -0.4em;
+}
+
+blockquote {
+    background-color: transparent;
+    border-left: none;
+    padding: 10px;
+    margin: 10px 0;
+    font-style: italic;
+    color: lightpink;
+}
+
+footer {
+    background-color: grey;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 0;
+    grid-area: footer;
+}
